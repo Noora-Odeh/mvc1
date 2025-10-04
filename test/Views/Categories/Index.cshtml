@@ -1,0 +1,8 @@
+﻿<h1>hello</h1>
+
+<ul>
+    @foreach (var category in Model)
+    {
+        <li>@category.Name <a href="/categories/details/@category.Id">Details</a></li>
+    }
+</ul>
